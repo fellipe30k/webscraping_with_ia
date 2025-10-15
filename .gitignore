@@ -1,0 +1,30 @@
+# Logs
+logs/
+*.log
+
+# Docker
+.docker/
+
+# Ruby
+.bundle/
+vendor/
+.ruby-version
+
+# Ollama
+.ollama/
+
+# Desenvolvimento
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporários
+tmp/
+temp/

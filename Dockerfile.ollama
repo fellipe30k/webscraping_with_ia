@@ -1,0 +1,17 @@
+FROM ollama/ollama:latest
+
+# Instalar curl se não estiver disponível
+USER root
+RUN apt-get update && apt-get install -y curl && rm -rf /var/lib/apt/lists/*
+
+# Criar script para baixar modelo na inicialização
+COPY download-model.sh /usr/local/bin/download-model.sh
+RUN chmod +x /usr/local/bin/download-model.sh
+
+# Script de entrada personalizado
+COPY entrypoint-ollama.sh /usr/local/bin/entrypoint-ollama.sh
+RUN chmod +x /usr/local/bin/entrypoint-ollama.sh
+
+EXPOSE 11434
+
+ENTRYPOINT ["/usr/local/bin/entrypoint-ollama.sh"]
