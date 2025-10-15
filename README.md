@@ -22,7 +22,7 @@ Sistema completo de webscraping que utiliza Inteligência Artificial para extrai
 
 ```bash
 # Navegar para o diretório
-cd /mnt/disco_931gb/ia_webscraping
+cd /ia_webscraping
 
 # Build inicial com download automático do modelo (pode demorar 5-10 minutos)
 ./build.sh
